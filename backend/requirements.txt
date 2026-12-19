@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+pydantic>=2.9,<3
+uvicorn[standard]>=0.30,<1
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=11,<13
+opencv-python-headless>=4.10,<5
+python-dotenv>=1,<2
+piper_control @ git+https://github.com/Reimagine-Robotics/piper_control.git@d82fc9f2c572baf7923ae3b7b60ae5a150d62404
