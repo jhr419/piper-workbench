@@ -142,3 +142,7 @@ npm --prefix frontend run build
 Python 使用 Ruff 格式，前端使用 Prettier。运行数据、依赖、构建产物和 `.env` 均被忽略。提交前检查 `git status --short --untracked-files=all`，确认没有现场点位、相机序列号、个人路径或凭据。
 
 项目代码采用 MIT；上游模型及许可证见 [第三方声明](THIRD_PARTY_NOTICES.md)。
+
+## 开发需求归档
+
+项目开发阶段使用的原始需求与增量文档见 [需求文档目录](docs/requirements/README.md)。
